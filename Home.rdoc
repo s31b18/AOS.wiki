@@ -43,22 +43,50 @@ A. Boot Plan9 on Android Devices:
                 1. Volumn Down = RIGHT MOUSE KEY
                 2. Alt + Volumn Down = Middle KEY (Haven't try)
                 3. Tap = LEFT MOUSE KEY 
-            b. Frequenctly Use softwares
-                1. sam (text Editor)
+B. Running Plan9 on Linux and Windows
+...TO-DO
+C. Plan9 Info
+   1. sam (text Editor)
                    i. type sam -d to open sam
                    ii. after openning sam, start to type the content after typing a 
                    iii. when finishing typing the content, type .
                    iv. type w filename to save the file
-                2. Mothra (Browser)
+  2. Mothra (Browser)
                    features: 1. you can download the content of website to as a file to location environment
                              2. test the network connection    
-                3. Git  
-                   Copy this git shell wrapper script to /rc/bin
-                   http://9legacy.org/9legacy/tools/git
-                4. Set environment Variable
-                   var=xxx
-                5  Compile C
-                   i. C compilation: 2c testing.c
-                   ii: C linking: 2l testing.2
-                   iii Running C exe: out.2
-B. Running Plan9 on Linux and Windows
+                   Exit: Url -> q
+  3. Git  
+     Copy this git shell wrapper script to /rc/bin
+     http://9legacy.org/9legacy/tools/git
+     Problem: Clone is not work
+     Solve: Clone url = xxxx.github.com.git (delete .git)
+  4. Set environment Variable
+     var=xxx
+  5  Compile C (8->x86)
+     i. C compilation: 8c testing.c
+     ii: C linking: 8l testing.8
+     iii Running C exe: out.8
+     C lib
+        1. u.h
+        2. libc.h (Common Method)
+        3. stdio.h (IO)
+  6. Network Configuration (/net)
+     i. Internal Node
+     ii. C Socket
+     iii. Curl source
+          hget url >>local_file_name.file_format
+  7. Web Server (In Progress)
+  ....
+  8. 9fs (Plan9 Software Package Manager) (9fs ...)
+  9. Decompress
+     tar xzf xxx.tgz
+  10. Rc Shell
+     Run rc xxx.rc
+  11 Go Compiler (Work)
+  ....
+  12 Python Compiler (Work)
+  ....
+  13 GNU GCC G++ (In Progress)
+  ...
+  14 Java Kaffe (Give up.....so difficult to cross-compile)
+
