@@ -83,7 +83,7 @@ C. Plan9 Info
   10. Rc Shell
      Run rc xxx.rc
   11 Go Compiler (Work)
-  ....
+  https://github.com/s31b18/go-plan9-386
   12 Python Compiler (Work)
   ....
   13 GNU GCC G++ (In Progress)
