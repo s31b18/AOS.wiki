@@ -71,9 +71,11 @@ C. Plan9 Info
         2. libc.h (Common Method)
         3. stdio.h (IO)
   6. Network Configuration (/net)
-     i. Internal Node
-     ii. C Socket
-     iii. Curl source
+     i Terminal 
+     https://zhuanlan.zhihu.com/p/37071700
+     ii. Internal Node
+     iii. C Socket
+     iiii. Curl source
           hget url >>local_file_name.file_format
   7. Web Server (In Progress)
   ....
