@@ -82,11 +82,17 @@ C. Plan9 Info
      tar xzf xxx.tgz
   10. Rc Shell
      Run rc xxx.rc
-  11 Go Compiler (Work)
+  11 Go Compiler (Success) GO 1.9
   https://github.com/s31b18/go-plan9-386
-  12 Python Compiler (Work)
+  12 Python Compiler (Success)
   ....
-  13 GNU GCC G++ (In Progress)
-  ...
+  13 GNU GCC G++ (Success) GNU 3.0
+  https://9p.io/wiki/plan9/porting_alien_software_to_plan_9/index.html
+  https://s3.amazonaws.com/plan9-bell-labs/sources/extra/gcc/gnubin.tgz   GNU 3.0
+  After install, Copy all the file to the target location
+  Run rc/bin/gsh
+  Testing run g++ testing.cpp
   14 Java Kaffe (Give up.....so difficult to cross-compile)
-
+  15 Create User
+    http://fqa.9front.org/fqa7.html
+ 
