@@ -3,7 +3,7 @@
      Source code : https://github.com/limboemu/limbo
 2. Download 9front disk file
     9front disk (with GO1.9.7,git,python) : https://drive.google.com/file/d/1eHnkcqziUfwaDf9njDA0MFUbPPt-4Z2t/view
-3. Loading 9front disk file to Limbo Emulator
+3. Load 9front disk file to Limbo Emulator
         i. Download 9front image
            9front image : http://9front.org/iso/
         ii. Set up Limbo Emulator
