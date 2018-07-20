@@ -23,7 +23,7 @@
                  BootSetting: 
                   Boot from Device: CD ROM
                  User Interface: SDL
-              iii. Run Limbo emulator
+              i. Run Limbo emulator
               *** If you want to use the PC style keyboard, you can install Hacker Keyboard 
               Hacker Keyboard: https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard&hl=en
               Features: Allow you to use Alt, Ctrl, Fn....
