@@ -1,7 +1,7 @@
 1. Download and Install Limbo Emulator (2_9_1_arm) 
           APK : https://play.google.com/store/apps/detailsid=fr.energycube.android.app.com.limbo.emu.main.armv7&hl=en_US
           Source code : https://github.com/limboemu/limbo
-2. Loading Plan 9 Iamge to Limbo Emulator
+2. Load Plan 9 Iamge to Limbo Emulator
              i. Download 9front image
                 9front image : http://9front.org/iso/
              ii. Set up Limbo Emulator
