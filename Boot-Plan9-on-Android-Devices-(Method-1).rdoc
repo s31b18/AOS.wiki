@@ -1,4 +1,3 @@
-A. Boot Plan9 on Android Devices:
      1. Download and Install Limbo Emulator (2_9_1_arm) 
           APK : https://play.google.com/store/apps/detailsid=fr.energycube.android.app.com.limbo.emu.main.armv7&hl=en_US
           Source code : https://github.com/limboemu/limbo
