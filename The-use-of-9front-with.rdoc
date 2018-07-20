@@ -1,0 +1,53 @@
+1. sam (text Editor)
+                   i. type sam -d to open sam
+                   ii. after openning sam, start to type the content after typing a 
+                   iii. when finishing typing the content, type .
+                   iv. type w filename to save the file
+2. Mothra (Browser)
+                   features: 1. you can download the content of website to as a file to location environment
+                             2. test the network connection    
+                   Exit: Url -> q
+3. Git  
+     Copy this git shell wrapper script to /rc/bin
+     http://9legacy.org/9legacy/tools/git
+     Problem: Clone is not work
+     Solve: Clone url = xxxx.github.com.git (delete .git)
+4. Set environment Variable
+     var=xxx
+5  Compile C (8->x86)
+     i. C compilation: 8c testing.c
+     ii: C linking: 8l testing.8
+     iii Running C exe: out.8
+     C lib
+        1. u.h
+        2. libc.h (Common Method)
+        3. stdio.h (IO)
+6. Network Configuration (/net)
+     i Terminal 
+     https://zhuanlan.zhihu.com/p/37071700
+     ii. Internal Node
+     iii. C Socket
+     iiii. Curl source
+          hget url >>local_file_name.file_format
+7. Web Server (In Progress)
+  ....
+8. 9fs (Plan9 Software Package Manager) (9fs ...)
+9. Decompress
+     tar xzf xxx.tgz
+10. Rc Shell
+     Run rc xxx.rc
+11 Go Compiler (Success) GO 1.9
+  https://github.com/s31b18/go-plan9-386
+12 Python Compiler (Success)
+  ....
+13 GNU GCC G++ (Success) GNU 3.0
+  https://9p.io/wiki/plan9/porting_alien_software_to_plan_9/index.html
+  https://s3.amazonaws.com/plan9-bell-labs/sources/extra/gcc/gnubin.tgz   GNU 3.0
+  After install, Copy all the file to the target location
+  Run rc/bin/gsh
+  Testing run g++ testing.cpp
+14 Java Kaffe (Give up.....so difficult to cross-compile)
+15 Create User
+    http://fqa.9front.org/fqa7.html
+ 
+   
