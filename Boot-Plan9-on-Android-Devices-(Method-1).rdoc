@@ -1,10 +1,10 @@
 1. Download and Install Limbo Emulator (2_9_1_arm) 
           APK : https://play.google.com/store/apps/detailsid=fr.energycube.android.app.com.limbo.emu.main.armv7&hl=en_US
           Source code : https://github.com/limboemu/limbo
-2. Load Plan 9 Iamge to Limbo Emulator
-             i. Download 9front image
-                9front image : http://9front.org/iso/
-             ii. Set up Limbo Emulator
+2. Download 9front image
+          9front image : http://9front.org/iso/
+3. Load Plan 9 Iamge to Limbo Emulator
+             i. Set up Limbo Emulator
                  CPU/Board: 
                   Architecture: x86
                   Machine Type: pc
@@ -27,14 +27,14 @@
               *** If you want to use the PC style keyboard, you can install Hacker Keyboard 
               Hacker Keyboard: https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard&hl=en
               Features: Allow you to use Alt, Ctrl, Fn....
-     3. Install Plan9  
+4. Install Plan9  
             a. Press Enter until you see the GUI interface
             b. Type inst/start
             c. Follow http://neonpulse.net/2017/09/30/installing-9front-in-vmware/ or http://fqa.9front.org/fqa4.html
             (In most case, use default setting)
             d. Long time for copydist, probably more than one hour for android device
             e. If you see the disk cache is full, re-do step 3 
-     4. Using Plan9 on android devices
+5. Using Plan9 on android devices
             a. Shortcut Key 
                 1. Volumn Down = RIGHT MOUSE KEY
                 2. Alt + Volumn Down = Middle KEY 
