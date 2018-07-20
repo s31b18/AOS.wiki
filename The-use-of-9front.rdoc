@@ -49,5 +49,8 @@
 14. Java Kaffe (Give up.....so difficult to cross-compile)
 15. Create User
      http://fqa.9front.org/fqa7.html
+16. AutoConf AutoMake
+17. Perl (Sccuess)
+    ....
  
    
