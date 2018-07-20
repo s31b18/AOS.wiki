@@ -18,17 +18,17 @@
      i. C compilation: 8c testing.c
      ii: C linking: 8l testing.8
      iii Running C exe: out.8
-     C lib
-        1. u.h
-        2. libc.h (Common Method)
-        3. stdio.h (IO)
+     iv. C lib
+        a. u.h
+        b. libc.h (Common Method)
+        c. stdio.h (IO)
 6. Network Configuration (/net)
      i Terminal 
-     https://zhuanlan.zhihu.com/p/37071700
+        https://zhuanlan.zhihu.com/p/37071700
      ii. Internal Node
      iii. C Socket
      iv. Curl source
-     hget url >>local_file_name.file_format
+         hget url >>local_file_name.file_format
 7. Web Server (In Progress)
      ....
 8. 9fs (Plan9 Software Package Manager) (9fs ...)
