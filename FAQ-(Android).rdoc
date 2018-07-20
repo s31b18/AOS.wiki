@@ -1,0 +1,15 @@
+1. Wait long time for copy disk
+   => Normally 1 to 2 hours for copy disk
+      Improvement: 
+       => 1. Make a smaller disk
+       => 2. Use method 2
+2. System Crash when I run Go Compiler on Blue Stack
+   => Don't use blue-stack 
+   => Better to use VirualBox with android iso
+3. Cannot run Limbo on android 4.4
+   => Use higher version of android (Probably >5.0)
+   => Go to ask Limbo
+4. No enough space for installing 9front
+   => Go to buy a new mobile phone with larger space 
+   => At least 4-5 GB Free space
+   
