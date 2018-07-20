@@ -28,9 +28,9 @@
      ii. Internal Node
      iii. C Socket
      iiii. Curl source
-          hget url >>local_file_name.file_format
+     hget url >>local_file_name.file_format
 7. Web Server (In Progress)
-  ....
+   ....
 8. 9fs (Plan9 Software Package Manager) (9fs ...)
 9. Decompress
      tar xzf xxx.tgz
