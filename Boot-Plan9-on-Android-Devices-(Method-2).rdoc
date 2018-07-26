@@ -2,7 +2,7 @@
      APK : https://play.google.com/store/apps/detailsid=fr.energycube.android.app.com.limbo.emu.main.armv7&hl=en_US
      Source code : https://github.com/limboemu/limbo
 2. Download 9front disk file
-    9front disk (with GO1.9.7,git,python) : https://drive.google.com/file/d/1eHnkcqziUfwaDf9njDA0MFUbPPt-4Z2t/view
+    9front disk image : https://drive.google.com/file/d/1eHnkcqziUfwaDf9njDA0MFUbPPt-4Z2t/view
 3. Load 9front disk file to Limbo Emulator
         i. Download 9front image
            9front image : http://9front.org/iso/
