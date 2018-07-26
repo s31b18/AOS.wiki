@@ -34,7 +34,7 @@
             (In most case, use default setting)
             d. Long time for copydist, probably more than one hour for android device
             e. If you see the disk cache is full, re-do step 3 
-5. Using Plan9 on android devices
+5. Using 9front on android devices
             a. Shortcut Key 
                 1. Volumn Down = RIGHT MOUSE KEY
                 2. Alt + Volumn Down = Middle KEY 
