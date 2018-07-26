@@ -5,6 +5,7 @@
 > ### Solve: Configure larger disk / Use hijs instead of cwfs 
 > ### Solve: cd /sys/src , mk nuke 
 ## 3. Cannot connect to network
+> ![](https://pic1.zhimg.com/v2-82f72ba16ef2a0beaf412d308ccf6ba2_1200x500.jpg) 
 > ### Solve: Read Quick Tutorial To Use Plan9 "Network Configuration"
 ## 4. Cannot use the commands in Plan9 Doc 
 > ![](http://fqa.9front.org/csharp.gif)
