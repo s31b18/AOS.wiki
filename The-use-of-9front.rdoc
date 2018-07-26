@@ -1,56 +1,78 @@
 1. sam (text Editor)
-                   i. type sam -d to open sam
-                   ii. after openning sam, start to type the content after typing a 
-                   iii. when finishing typing the content, type .
-                   iv. type w filename to save the file
+    a. Type sam -d to open sam
+    b  After opening sam, type a and press Enter
+    c. Type your contents
+    d. After finishing typing your contents, type .
+    e. Type w save_filename to save the file
 2. Mothra (Browser)
-                   features: 1. you can download the content of website to as a file to location environment
-                             2. test the network connection    
-                   Exit: Url -> q
+     mothra
+     Features: 1. You can download the content of website to as a file to location environment
+               2. test the network connection    
+     Exit: In URL input field, type q
 3. Git  
-     Copy this git shell wrapper script to /rc/bin
-     http://9legacy.org/9legacy/tools/git
+     cd /rc/bin
+     hget http://9legacy.org/9legacy/tools/git >>git
      Problem: Clone is not work
-     Solve: Clone url = xxxx.github.com.git (delete .git)
-4. Set environment Variable
+     Solve: Use git clone xxxx.github.com instead of xxxx.github.com.git (Delete .git)
+4. Set Environment Variable (All environment variables locates in /env)
      var=xxx
-5. Compile C (8->x86)
-     i. C compilation: 8c testing.c
-     ii: C linking: 8l testing.8
-     iii Running C exe: out.8
+     E.g. GOPATH="/bin"
+5. Bind Path Variable 
+     bind -a /your_path /bin
+     E.g. bind -a /tmp/go /bin 
+6. RC / SH Script (All RC scripts locates in /rc/bin )
+     Run rc shell rc
+     Run sh shell sh
+5. Compile C Program on X86 Plan9
+     i. C Compilation: 8c testing.c
+     ii: C Linking: 8l testing.8
+     iii Execute C Program: out.8
      iv. C lib
-        a. u.h
+        a. u.h (Require)
         b. libc.h (Common Method)
         c. stdio.h (IO)
-6. Network Configuration (/net)
-     i Terminal 
+6. Network Configuration (All network program locate in /net)
+     i Cannot connect to internet
         https://zhuanlan.zhihu.com/p/37071700
-     ii. Internal Node
-     iii. C Socket
-     iv. Curl source
-         hget url >>local_file_name.file_format
-7. Web Server (In Progress)
-     ....
-8. 9fs (Plan9 Software Package Manager) (9fs ...)
+     ii. C Socket
+        Later
+     iv. Hget source (Wget)
+        hget url >>local_file_name.file_format
+        E.g. hget http://www.google.com/hi.txt >>hi.txt
+7. Mount ISO Image
+     Later
+8. 9fs (Plan9 Software Package Manager) 
+     9fs sources // Fail
 9. Decompress
      tar xzf xxx.tgz
-10. Rc Shell
-     Run rc xxx.rc
-11. Go Compiler (Success) GO 1.9
-     https://github.com/s31b18/go-plan9-386
-12. Python Compiler (Success)
-     ....
-13. GNU GCC G++ (Success) GNU 3.0
-     https://9p.io/wiki/plan9/porting_alien_software_to_plan_9/index.html
-     https://s3.amazonaws.com/plan9-bell-labs/sources/extra/gcc/gnubin.tgz   GNU 3.0
-     After install, Copy all the file to the target location
-     Run rc/bin/gsh
-     Testing run g++ testing.cpp
-14. Java Kaffe / Open JDK (Later)
-15. Create User
-     http://fqa.9front.org/fqa7.html
-16. AutoConf AutoMake
-17. Perl (Sccuess)
-    ....
- 
-   
+11. Go 1.10
+     go ....
+     Check go environment variable : go env
+     GOROOT should point to go root directory
+     GOPATH should point to somewhere w
+     Go (/bin)
+12. Python 2.5.1
+     python .....
+13. GNU GCC G++ GNU 3.0
+     gcc ...
+     g++ ...
+     make -f Makefile...
+14. Autoconf 
+      You cannot use autoconf in glenda (Since it cannot create tmp file) 
+      a. Switch to another user
+      b. autoconf
+15. automake , autoscan
+      Missing Perl Posix Module , Failt
+16. Create NewUser
+      Later
+17. Perl (Missing POSIX Module)
+      perl ....
+18. OpenSSH
+      ssh...
+19. Curl
+      curl...
+20. Vim 
+     vim hi
+      Press Ctrl+C = Press Esc in Linux Version Vim
+21. Port Forwarding Setting in Virtual Box and Plan9
+      Later
