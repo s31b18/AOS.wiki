@@ -1,1 +1,1 @@
-:)
+![](http://fqa.9front.org/goaway.jpg)
