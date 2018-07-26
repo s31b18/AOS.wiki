@@ -1,9 +1,9 @@
-1. sam (text Editor)
-    a. Type sam -d to open sam
-    b  After opening sam, type a and press Enter
-    c. Type your contents
-    d. After finishing typing your contents, type .
-    e. Type w save_filename to save the file
+1. sam (Text Editor)(Doesn't Require Mouse)
+     a. Type sam -d to open sam
+     b  After opening sam, type a and press Enter
+     c. Type your contents
+     d. After finishing typing your contents, type .
+     e. Type w save_filename to save the file
 2. Mothra (Browser)
      mothra
      Features: 1. You can download the content of website to as a file to location environment
@@ -13,7 +13,7 @@
      cd /rc/bin
      hget http://9legacy.org/9legacy/tools/git >>git
      Problem: Clone is not work
-     Solve: Use git clone xxxx.github.com instead of xxxx.github.com.git (Delete .git)
+     Solve: Use git clone xxxx.github.com instead of git clone xxxx.github.com.git (Delete .git)
 4. Set Environment Variable (All environment variables locates in /env)
      var=xxx
      E.g. GOPATH="/bin"
@@ -40,17 +40,19 @@
         hget url >>local_file_name.file_format
         E.g. hget http://www.google.com/hi.txt >>hi.txt
 7. Mount ISO Image
-     Later
+     mount <{9660srv -s} /n/iso /path/to/9front.iso
+     cd /n/iso
 8. 9fs (Plan9 Software Package Manager) 
      9fs sources // Fail
 9. Decompress
      tar xzf xxx.tgz
-11. Go 1.10
+11. Go 1.10 (gx installed)
      go ....
      Check go environment variable : go env
      GOROOT should point to go root directory
      GOPATH should point to somewhere w
      Go (/bin)
+     Go Path = tmp/gocode
 12. Python 2.5.1
      python .....
 13. GNU GCC G++ GNU 3.0
@@ -58,21 +60,29 @@
      g++ ...
      make -f Makefile...
 14. Autoconf 
-      You cannot use autoconf in glenda (Since it cannot create tmp file) 
-      a. Switch to another user
-      b. autoconf
-15. automake , autoscan
-      Missing Perl Posix Module , Failt
+     You cannot use autoconf in glenda (Since it cannot create tmp file) 
+     a. Switch to another user
+     b. autoconf
+15. Automake, Autoscan
+     Missing Perl Posix Module , Failt
 16. Create NewUser
-      Later
+     echo newuser username >>/srv/cwfs.cmd
+     con -C /srv/cwfs.cmd //Examine this file, and the contents of the /usr directory, to evaluate success
+     Type Ctrl-\ to resume the con prompt, followed by q to quit.
+     Power off Machine and Login as another user 
+     /sys/lib/newuser // Create user Profile
+     Press Mouse Right Key and Use Mouse key to Click new
+     Drag to create a new window
 17. Perl (Missing POSIX Module)
-      perl ....
+     perl ....
 18. OpenSSH
-      ssh...
+     ssh...
 19. Curl
-      curl...
-20. Vim 
+     curl...
+20. Vim (Text Editor)
      vim hi
-      Press Ctrl+C = Press Esc in Linux Version Vim
+     Press Ctrl+C = Press Esc in Linux Version Vim
 21. Port Forwarding Setting in Virtual Box and Plan9
-      Later
+     Later
+22. ACME (Text Editor)(Require Mouse)
+     acme hi
