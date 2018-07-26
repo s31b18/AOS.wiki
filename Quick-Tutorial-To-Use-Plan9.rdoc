@@ -48,7 +48,7 @@
      mount <{9660srv -s} /n/iso /path/to/9front.iso
      cd /n/iso
 8. 9fs (Plan9 Software Package Manager) 
-     9fs sources // Fail
+     9fs sources // Fail No Response
 9. Decompress
      tar xzf xxx.tgz
 11. Go 1.10 (gx installed)
