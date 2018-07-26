@@ -6,3 +6,7 @@
 > ### Solve: cd /sys/src , mk nuke 
 ## 3. Cannot connect to network
 > ### Solve: Read Quick Tutorial To Use Plan9 "Network Configuration"
+## 4. Cannot use the commands in Plan9 Doc 
+> ![](http://fqa.9front.org/csharp.gif)
+> ### Plan9 != 9front
+
