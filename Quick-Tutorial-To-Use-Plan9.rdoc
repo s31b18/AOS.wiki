@@ -66,8 +66,8 @@
      make -f Makefile...
 14. Autoconf 
      You cannot use autoconf in glenda (Since it cannot create tmp file) 
-     a. Switch to another user
-     b. autoconf
+      So, you need to ..switch to another user
+          use autoconf
 15. Automake, Autoscan
      Installed but missing Perl Posix Module , Fail
 16. Create NewUser
