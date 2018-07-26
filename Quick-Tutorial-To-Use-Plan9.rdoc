@@ -28,22 +28,22 @@
      ii: C Linking: 8l testing.8
      iii Execute C Program: out.8
      iv. C lib
-        a. u.h (Require)
-        b. libc.h (Common Method)
-        c. stdio.h (IO)
+         a. u.h (Require)
+         b. libc.h (Common Method)
+         c. stdio.h (IO)
 6. Network Configuration (All network program locate in /net)
      i. Configure Network Interface Card (DHCP)
         ip/ipconfig // use DHCP to configure the network interface card
      ii. Check Network Configuration
          cat /net/iproute // Show routing table
          cat /net/ndb // Show network interface card configuration message
-     iv. Configure Network Interface Card (Static IP)
+     iII. Configure Network Interface Card (Static IP)
+          Later
+     iV. C Socket
          Later
-     ii. C Socket
-         Later
-     iv. Hget source (Wget)
-        hget url >>local_file_name.file_format
-        E.g. hget http://www.google.com/hi.txt >>hi.txt
+     iVi. Hget source (Wget)
+          hget url >>local_file_name.file_format
+          E.g. hget http://www.google.com/hi.txt >>hi.txt
 7. Mount ISO Image
      mount <{9660srv -s} /n/iso /path/to/9front.iso
      cd /n/iso
@@ -88,6 +88,9 @@
      vim hi
      Press Ctrl+C = Press Esc in Linux Version Vim
 21. Port Forwarding Setting in Virtual Box and Plan9
-     Later
+     cat /net/ndb // Check VM NIC IP Address (ip=....)
+     Change your NIC from Intel PRO/1000 .... to PCnet FAST .... in Virtual Box Machine Network Setting
+     Port Forwarding Setting
+       Socket TCP YOUR_HOST_MACHINE_IP YOUR_HOST_MACHINE_LISTEN_PORT VM_NIC_IP_Address LISTEN_PORT
 22. ACME (Text Editor)(Require Mouse)
      acme hi
