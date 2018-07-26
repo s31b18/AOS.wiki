@@ -32,10 +32,15 @@
         b. libc.h (Common Method)
         c. stdio.h (IO)
 6. Network Configuration (All network program locate in /net)
-     i Cannot connect to internet
-        https://zhuanlan.zhihu.com/p/37071700
+     i. Configure Network Interface Card (DHCP)
+        ip/ipconfig // use DHCP to configure the network interface card
+     ii. Check Network Configuration
+         cat /net/iproute // Show routing table
+         cat /net/ndb // Show network interface card configuration message
+     iv. Configure Network Interface Card (Static IP)
+         Later
      ii. C Socket
-        Later
+         Later
      iv. Hget source (Wget)
         hget url >>local_file_name.file_format
         E.g. hget http://www.google.com/hi.txt >>hi.txt
@@ -64,7 +69,7 @@
      a. Switch to another user
      b. autoconf
 15. Automake, Autoscan
-     Missing Perl Posix Module , Failt
+     Installed but missing Perl Posix Module , Fail
 16. Create NewUser
      echo newuser username >>/srv/cwfs.cmd
      con -C /srv/cwfs.cmd //Examine this file, and the contents of the /usr directory, to evaluate success
@@ -75,7 +80,7 @@
      Drag to create a new window
 17. Perl (Missing POSIX Module)
      perl ....
-18. OpenSSH
+18. OpenSSH / OpenSSL
      ssh...
 19. Curl
      curl...
