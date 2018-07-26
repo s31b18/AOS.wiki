@@ -1,17 +1,17 @@
 Disk Image
-   https://drive.google.com/file/d/17rP7T0kFAtEsX7V5YkZNqIFIW_cZGKdb/view?usp=sharing
- 
-Python
-GCC G++
-Make 
-AutoMake
-AutoConf AutoMake AutoScan
-Vim
-OpenSSH Client
-Perl
-Go (gx,ipfs)
-Curl
-....
+   https://drive.google.com/file/d/17rP7T0kFAtEsX7V5YkZNqIFIW_cZGKdb/view?usp=sharing 
+   Python
+   GCC G++
+   Make 
+   AutoMake
+   AutoConf AutoMake AutoScan
+   Vim
+   OpenSSH Client 
+   OpenSSL
+   Perl
+   Go (gx,ipfs)
+   Curl
+   ....
 
 Bind All Environment Variables
   cd /rc/bin/astri
