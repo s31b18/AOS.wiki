@@ -3,7 +3,7 @@
           Source code : https://github.com/limboemu/limbo
 2. Download 9front image
           9front image : http://9front.org/iso/
-3. Load Plan 9 Iamge to Limbo Emulator
+3. Load 9front Iamge to Limbo Emulator
              i. Set up Limbo Emulator
                  CPU/Board: 
                   Architecture: x86
@@ -27,7 +27,7 @@
               *** If you want to use the PC style keyboard, you can install Hacker Keyboard 
               Hacker Keyboard: https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard&hl=en
               Features: Allow you to use Alt, Ctrl, Fn....
-4. Install Plan9  
+4. Install 9front
             a. Press Enter until you see the GUI interface
             b. Type inst/start
             c. Follow http://neonpulse.net/2017/09/30/installing-9front-in-vmware/ or http://fqa.9front.org/fqa4.html
