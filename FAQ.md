@@ -2,7 +2,8 @@
 > ![](http://fqa.9front.org/php.gif)
 ## 2. File System Full / Cache Full...
 > ![](http://fqa.9front.org/haskell.gif) 
-> ### Solve: Configure larger disk / Use hijs instead of cwfs 
+> ### Solve: Configure larger disk size (>10MB) and use fix size disk
+> ### Solve: Use hijs instead of cwfs (File System)
 > ### Solve: cd /sys/src , mk nuke
 > ### Solve: Use SATA Controller
 ## 3. Cannot connect to network
