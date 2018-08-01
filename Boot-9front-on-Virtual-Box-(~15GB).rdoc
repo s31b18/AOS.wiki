@@ -1,9 +1,16 @@
-Disk Image
-   https://drive.google.com/file/d/17rP7T0kFAtEsX7V5YkZNqIFIW_cZGKdb/view?usp=sharing 
-   Add a SATA Controller and use SATA Controller with this disk Image   
-Software:
+How to Use ?
+   1. Download disk image 
+   2. Create a SATA Controller and assign the disk image to that SATA Controller
+
+Disk Image 
+   astri_plan9_v1.0 https://drive.google.com/file/d/17rP7T0kFAtEsX7V5YkZNqIFIW_cZGKdb/view?usp=sharing 
+   astri_plan9_v1.1 
+
+Versions
+ astri_plan9_v1.0 { 
    Python
-   GCC G++
+   GNU GCC C
+   GNU G++ (Fail) 
    Make 
    AutoMake
    AutoConf AutoMake AutoScan
@@ -13,7 +20,10 @@ Software:
    Perl
    Go (gx,ipfs)
    Curl
-   ....
+ }
+ astri_plan9_v1.1 { 
+   GNU G++ (Fixed)
+ } 
 
 Starting Rc Script (Bind all environment variables, configure network with DHCP)
    cd /rc/bin/astri
