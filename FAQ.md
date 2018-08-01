@@ -11,6 +11,6 @@
 ## 4. Cannot use the commands in Plan9 Doc 
 > ![](http://fqa.9front.org/csharp.gif)
 > ### Plan9 != 9front
-## 5. Download the file with large file size
+## 5. Download the file with large file size >400MB
 > ![](http://fqa.9front.org/php.gif)
 
