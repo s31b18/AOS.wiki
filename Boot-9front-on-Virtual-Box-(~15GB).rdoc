@@ -3,10 +3,21 @@ How to Use ?
    2. Create a SATA Controller and assign the disk image to that SATA Controller
 
 Disk Image 
-   astri_plan9_v1.0 https://drive.google.com/file/d/17rP7T0kFAtEsX7V5YkZNqIFIW_cZGKdb/view?usp=sharing 
    astri_plan9_v1.1 
+   astri_plan9_v1.0 https://drive.google.com/file/d/17rP7T0kFAtEsX7V5YkZNqIFIW_cZGKdb/view?usp=sharing 
 
 Versions
+ astri_plan9_v1.2 (In Progress) { 
+   Node.js
+   Apache
+   OpenSSHD
+   Update Python to the latest version
+ } 
+
+ astri_plan9_v1.1 (Latest Version) { 
+   GNU G++ (Fixed)
+ } 
+
  astri_plan9_v1.0 { 
    Python
    GNU GCC C
@@ -21,11 +32,8 @@ Versions
    Go (gx,ipfs)
    Curl
  }
- astri_plan9_v1.1 { 
-   GNU G++ (Fixed)
- } 
 
-Starting Rc Script (Bind all environment variables, configure network with DHCP)
+Script to configure the environment 
    cd /rc/bin/astri
    ggsh 
 
