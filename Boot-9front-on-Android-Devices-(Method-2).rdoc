@@ -2,11 +2,9 @@
      APK : https://play.google.com/store/apps/detailsid=fr.energycube.android.app.com.limbo.emu.main.armv7&hl=en_US
      Source code : https://github.com/limboemu/limbo
 2. Download 9front disk file
-    9front disk image : https://drive.google.com/file/d/1eHnkcqziUfwaDf9njDA0MFUbPPt-4Z2t/view
+     9front disk image : https://drive.google.com/file/d/1eHnkcqziUfwaDf9njDA0MFUbPPt-4Z2t/view
 3. Load 9front disk file to Limbo Emulator
-        i. Download 9front image
-           9front image : http://9front.org/iso/
-        ii. Set up Limbo Emulator
+        i. Set up Limbo Emulator
             CPU/Board: 
              Architecture: x86
              Machine Type: pc
@@ -22,7 +20,7 @@
             BootSetting: 
              Boot from Device: CD ROM
             User Interface: SDL
-         iii. Run Limbo emulator
+         ii. Run Limbo emulator
          *** If you want to use the PC style keyboard, you can install Hacker Keyboard 
          Hacker Keyboard: https://play.google.com/store/apps/details?id=org.pocketworkstation.pckeyboard&hl=en
          Features: Allow you to use Alt, Ctrl, Fn....
