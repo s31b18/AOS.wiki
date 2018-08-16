@@ -6,7 +6,7 @@
      e. Type w save_filename to save the file
 2. Mothra (Browser)
      mothra
-     Features: 1. You can download the content of website to as a file to location environment
+     Features: 1. You can download the content of website and save as a file to local environment
                2. test the network connection    
      Exit: In URL input field, type q
 3. Git  
