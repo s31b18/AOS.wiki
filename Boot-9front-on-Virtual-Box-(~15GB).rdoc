@@ -1,8 +1,8 @@
 How to Use ?
-   1. Download disk image 
+   1. Download disk file
    2. Create a SATA Controller and assign the disk image to that SATA Controller
 
-Disk Image 
+Disk File
    astri_plan9_v1.1 https://drive.google.com/file/d/1-NuQVfJ7otoDBvk34vKkBFIbVC4cLLJV/view?usp=sharing
    astri_plan9_v1.0 https://drive.google.com/file/d/17rP7T0kFAtEsX7V5YkZNqIFIW_cZGKdb/view?usp=sharing 
 
