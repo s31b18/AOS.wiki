@@ -12,15 +12,15 @@
 3. Git  
      cd /rc/bin
      hget http://9legacy.org/9legacy/tools/git >>git
-     Problem: Clone is not work
+     Problem: Clone does not work
      Solve: Use git clone xxxx.github.com instead of git clone xxxx.github.com.git (Delete .git)
-4. Set Environment Variable (All environment variables locates in /env)
+4. Set Environment Variable (All environment variables locate in /env)
      var=xxx
      E.g. GOPATH="/bin"
 5. Bind Path Variable 
      bind -a /your_path /bin
      E.g. bind -a /tmp/go /bin 
-6. RC / SH Script (All RC scripts locates in /rc/bin )
+6. RC / SH Script (All RC scripts locate in /rc/bin )
      Run rc shell rc
      Run sh shell sh
 5. Compile C Program on X86 Plan9
@@ -29,7 +29,7 @@
      iii Execute C Program: out.8
      iv. C lib
          a. u.h (Require)
-         b. libc.h (Common Method)
+         b. libc.h (Require)
          c. stdio.h (IO)
 6. Network Configuration (All network program locate in /net)
      i. Configure Network Interface Card (DHCP)
@@ -54,8 +54,8 @@
 11. Go 1.10 (gx installed)
      go ....
      Check go environment variable : go env
-     GOROOT should point to go root directory
-     GOPATH should point to somewhere w
+     GOROOT should point to GO root directory
+     GOPATH should point to somewhere 
      Go (/bin)
      Go Path = tmp/gocode
 12. Python 2.5.1
@@ -107,3 +107,7 @@
      cp filename filename // 
      chmod 007 filename // = chmod 777 in Linux
      mkdir directory_name // create directory 
+25. wget
+    ...
+26. OpenSSL
+    ...
