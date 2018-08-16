@@ -3,18 +3,21 @@ How to Use ?
    2. Create a SATA Controller and assign the disk image to that SATA Controller
 
 Disk Image 
-   astri_plan9_v1.1 
+   astri_plan9_v1.1 https://drive.google.com/file/d/1-NuQVfJ7otoDBvk34vKkBFIbVC4cLLJV/view?usp=sharing
    astri_plan9_v1.0 https://drive.google.com/file/d/17rP7T0kFAtEsX7V5YkZNqIFIW_cZGKdb/view?usp=sharing 
 
 Version History
  astri_plan9_v1.2 (In Progress) { 
    Node.js
-   Apache
+   Ngnix
    Update Python to the latest version
  } 
 
  astri_plan9_v1.1 (Latest Version) { 
-   GNU G++ (Fixed)
+   GNU GCC (Newer Version)
+   GNU G++ (Newer Version)
+   zlib
+   wget
  } 
 
  astri_plan9_v1.0 { 
@@ -25,7 +28,7 @@ Version History
    AutoMake
    AutoConf AutoMake AutoScan
    Vim
-   OpenSSH Client 
+   OpenSSH  
    OpenSSL
    Perl
    Go (gx,ipfs)
