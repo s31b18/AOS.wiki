@@ -10,7 +10,6 @@ Version History
  astri_plan9_v1.2 (In Progress) { 
    Node.js
    Apache
-   OpenSSHD
    Update Python to the latest version
  } 
 
