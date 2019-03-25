@@ -87,6 +87,7 @@
 20. Vim (Text Editor)
      vim hi
      Press Ctrl+C = Press Esc in Linux Version Vim
+     Cannot use via SSH
 21. Port Forwarding Setting in Virtual Box and Plan9
      cat /net/ndb // Check VM NIC IP Address (ip=....)
      Change your NIC from Intel PRO/1000 .... to PCnet FAST .... in Virtual Box Machine Network Setting
@@ -108,6 +109,8 @@
      chmod 007 filename // = chmod 777 in Linux
      mkdir directory_name // create directory 
 25. wget
-    ...
+     wget ... (same as linux)
+26. hget
+     hget ... (same as linux)
 26. OpenSSL
     ...
